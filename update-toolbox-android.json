@@ -2,9 +2,9 @@
   "product": "MyToolbox",
   "platform": "android",
   "application_id": "com.mytoolbox.app",
-  "version": "0.7.4",
-  "version_code": 15,
-  "size": 6935085,
-  "sha256": "cb67148995a9c826d619f806399b9cf05005176fabff259ab066a31efc543298",
-  "url": "https://github.com/ermintr-cyber/MyMediaLibrary-Releases/releases/download/toolbox-android-v0.7.4/MyToolbox_Android_0.7.4.apk"
+  "version": "0.8.0",
+  "version_code": 16,
+  "size": 6984574,
+  "sha256": "0f522d5dba6adf4de336f370ac97b137c5b9f0b45042ad218b6bbff719a92fee",
+  "url": "https://github.com/ermintr-cyber/MyMediaLibrary-Releases/releases/download/toolbox-android-v0.8.0/MyToolbox_Android_0.8.0.apk"
 }
