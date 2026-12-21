@@ -2,9 +2,9 @@
   "product": "MyTVLibrary",
   "platform": "android-tv",
   "application_id": "com.mytoolbox.tvlibrary",
-  "version": "0.10.1",
-  "version_code": 39,
-  "size": 5275536,
-  "sha256": "6a0090e377b173f4d974108ea7ac49e5bf10ad1992cc3b4f015b16c6779c4220",
-  "url": "https://github.com/ermintr-cyber/MyMediaLibrary-Releases/releases/download/tv-android-v0.10.1/MyTVLibrary_AndroidTV_0.10.1.apk"
+  "version": "0.10.2",
+  "version_code": 40,
+  "size": 5277628,
+  "sha256": "fe87f0378bf37c20bf9e0f8b33c9f946c4e420b37aced4b9213b7b54220f47e1",
+  "url": "https://github.com/ermintr-cyber/MyMediaLibrary-Releases/releases/download/tv-android-v0.10.2/MyTVLibrary_AndroidTV_0.10.2.apk"
 }
